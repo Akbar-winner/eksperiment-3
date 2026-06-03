@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>project</title>
+</head>
+
+<body class="bg-[#121517]">
+    <header>
+        <div class="container mx-auto w-[85%]">
+            <div class="xl:flex xl:items-center">
+                <div class="flex items-center justify-between pt-[30px] xl:flex xl:gap-[95px] w-full">
+                    <img src="./img/StarBucks.svg" alt="Starbucks">
+                    <img class="xl:hidden" src="./img/Group 94.svg" alt="Menu">
+                    <ul class="text-white xl:flex xl:items-center xl:gap-[95px] hidden">
+                        <li><a class="hover:text-green-500 transition" href="#">Home</a></li>
+                        <li><a class="hover:text-green-500 transition" href="#">Select</a></li>
+                        <li><a class="hover:text-green-500 transition" href="#">Shop</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="container mx-auto w-[85%]">
+                <div class="xl:flex xl:items-center xl:justify-between xl:flex-row flex items-center flex-col-reverse">
+                    <div class="flex flex-col gap-[36px] mt-[20px] w-[358px] xl:w-[40%]">
+                        <p class="text-white text-[48px] font-[800] xl:text-[80px]">
+                            New Cafe <br> by <span
+                                class="font-[800] bg-gradient-to-r from-[#22c55e] to-[#15803d] bg-clip-text text-transparent">StarBucks</span>
+                        </p>
+                        <p class="text-white text-[12px] w-[85%] xl:text-[17px]">
+                            Have time to buy the most harmonious drinks in the new Starbucks coffee and don't forget
+                            about the discount!
+                        </p>
+                        <ul class="flex items-center justify-between xl:flex xl:justify-normal xl:gap-[20px]">
+                            <li>
+                                <button
+                                    class="btn-primary cursor-pointer bg-gradient-to-r from-[#22c55e] to-[#237249] text-white w-[223px] rounded-[55px] h-auto py-[13px] text-[16px] font-[700]">
+                                    Select a coffee
+                                </button>
+                            </li>
+                            <li>
+                                <button
+                                    class="btn-primary cursor-pointer bg-transparent border border-solid border-white text-white w-[112px] rounded-[55px] h-auto py-[13px] text-[16px] font-[700]">
+                                    More
+                                </button>
+                            </li>
+                        </ul>
+                        <div>
+                            <ul class="flex items-start gap-[30px]">
+                                <li class="text-white flex items-start flex-col w-[85px] text-[13px]">
+                                    <span class="text-[41px]">9k<span
+                                            class="text-[44px] font-[400] bg-gradient-to-r from-[#22c55e] to-[#15803d] bg-clip-text text-transparent">+</span></span>
+                                    Premium Users
+                                </li>
+                                <li class="text-white flex items-start flex-col w-[85px] text-[13px]">
+                                    <span class="text-[41px]">2k<span
+                                            class="text-[44px] font-[400] bg-gradient-to-r from-[#22c55e] to-[#15803d] bg-clip-text text-transparent">+</span></span>
+                                    Happy Customer
+                                </li>
+                                <li class="text-white flex items-start flex-col w-[85px] text-[13px]">
+                                    <span class="text-[41px]">28<span
+                                            class="text-[44px] font-[400] bg-gradient-to-r from-[#22c55e] to-[#15803d] bg-clip-text text-transparent">+</span></span>
+                                    Awards Winning
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex justify-center mt-[40px]">
+                        <img class="w-[50%] xl:w-[450px]" src="./img/Group 95.svg" alt="Starbucks Cup">
+                    </div>
+                </div>
+                <div class="px-[80px] xl:py-[40px]">
+                    <div
+                        class="bg-white flex items-center justify-center flex-col gap-[25px] rounded-[20px] h-auto py-[20px] mt-[60px] xl:flex xl:items-center xl:justify-between xl:flex-row xl:px-[80px] xl:rounded-[50px]">
+                        <div class="w-[170px] flex items-center justify-center flex-col text-center gap-[2px]">
+                            <div
+                                class="flex items-center justify-center w-[100px] h-[100px] bg-gradient-to-b from-[#22c55e] to-[#15803d] rounded-full shadow-md pl-[10px] xl:w-[125px] xl:h-[125px] xl:pl-[10px]">
+                                <img class="xl:w-[120px]" src="./img/21 1.svg" alt="Tasty">
+                            </div>
+                            <p class="text-[20px] font-[500] xl:text-[25px]">Tasty</p>
+                            <p class="text-[15px]">We have the most delicious coffee</p>
+                        </div>
+                        <div class="w-[170px] flex items-center justify-center flex-col text-center gap-[2px]">
+                            <div
+                                class="flex items-center justify-center w-[90px] h-[90px] bg-gradient-to-b from-[#22c55e] to-[#15803d] rounded-full shadow-md xl:w-[125px] xl:h-[125px]">
+                                <img class="xl:w-[120px]" src="./img/30 1 (1).svg" alt="Fast">
+                            </div>
+                            <p class="text-[20px] font-[500] xl:text-[25px]">Fast</p>
+                            <p class="text-[15px]">Our cafe will serve you quickly</p>
+                        </div>
+                        <div class="w-[165px] flex items-center justify-center flex-col text-center gap-[2px]">
+                            <div
+                                class="flex items-center justify-center w-[90px] h-[90px] bg-gradient-to-b from-[#22c55e] to-[#15803d] rounded-full shadow-md xl:w-[125px] xl:h-[125px]">
+                                <img class="xl:w-[120px]" src="./img/10 1 (2).svg" alt="Available">
+                            </div>
+                            <p class="text-[20px] font-[500] xl:text-[25px]">Available</p>
+                            <p class="text-[15px]">Cafe will serve at the most pleasant prices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container mx-auto w-[85%]">
+                <div class="flex items-start flex-col mt-[60px]">
+                    <img src="./img/Group 98.svg" alt="Process">
+                    <div class="flex flex-col items-start gap-[30px]">
+                        <p class="font-[800] text-[48px] text-white">
+                            We make <span
+                                class="bg-gradient-to-r bg-clip-text text-transparent from-[#22c55e] to-[#237249]">delicious</span>
+                        </p>
+                        <p class="text-[14px] text-white w-[320px]">
+                            Only in 2021 we have made more than 100,000 orders for you, your loved ones, all of you, and
+                            in 2022 we are ready to destroy the market
+                        </p>
+                        <div class="bg-[url(./img/orqafon-btn.svg)] bg-cover bg-no-repeat py-[60px] px-[30px]">
+                            <button
+                                class="btn-primary cursor-pointer bg-gradient-to-r from-[#22c55e] to-[#237249] text-white w-[195px] rounded-[55px] h-auto py-[11px] text-[16px] font-[600] flex items-center justify-center gap-2">
+                                <img src="./img/Polygon 1.svg" alt="Play">
+                                Cooking Process
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container mx-auto w-[85%]">
+                <div class="flex items-start flex-col mt-[60px]">
+                    <div class="flex flex-col items-start gap-[30px] w-full">
+                        <p class="font-[800] text-[48px] text-white">
+                            New Our <span
+                                class="bg-gradient-to-r bg-clip-text text-transparent from-[#22c55e] to-[#237249]">Products</span>
+                        </p>
+                        <p class="text-[14px] text-white w-[280px]">
+                            Have time to buy the most harmonious drinks in the new Starbucks coffee and don't forget
+                            about the discount!
+                        </p>
+
+                        <div class="w-full bg-[#0C1110] py-16 px-4 flex items-center justify-center rounded-[30px]">
+                            <div class="relative w-full max-w-[1100px] flex items-center justify-between gap-4">
+
+                                <div class="swiper mySwiper w-full overflow-hidden">
+                                    <div class="swiper-wrapper">
+
+                                        <div class="swiper-slide flex justify-center shrink-0">
+                                            <div
+                                                class="w-[183px] bg-[#121817] border border-green-500/10 rounded-[30px] p-[20px] flex flex-col items-center text-center text-white mt-12 relative">
+                                                <div
+                                                    class="flex items-center justify-center w-[140px] h-[140px] bg-[#1E3932] rounded-full mb-6 -mt-16 shadow-lg">
+                                                    <img src="https://www.starbucks.com.cn/assets/images/featured/beverages/cappuccino.png"
+                                                        class="w-[120px] h-auto object-contain rotate-[-15deg] drop-shadow-2xl"
+                                                        alt="Cappuccino">
+                                                </div>
+                                                <h3 class="text-xl font-semibold mb-2">Cappuccino</h3>
+                                                <p class="text-gray-400 text-sm mb-6">Our cafe will serve you quickly
+                                                </p>
+                                                <div class="flex items-center justify-between w-full px-2 mb-6">
+                                                    <span class="text-2xl font-bold">7,45$</span>
+                                                    <span class="text-gray-400 text-sm">330 ml</span>
+                                                </div>
+                                                <button
+                                                    class="btn-primary cursor-pointer bg-gradient-to-r from-[#22c55e] to-[#237249] text-white w-[122px] rounded-[55px] h-auto py-[9px] text-[12px] font-[600]">
+                                                    Buy Product
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <div class="swiper-slide flex justify-center shrink-0">
+                                            <div
+                                                class="w-[183px] bg-[#121817] border border-green-500/10 rounded-[30px] p-6 flex flex-col items-center text-center text-white mt-12 relative">
+                                                <div
+                                                    class="flex items-center justify-center w-[140px] h-[140px] bg-[#1E3932] rounded-full mb-6 -mt-16 shadow-lg">
+                                                    <img src="https://www.starbucks.com.cn/assets/images/featured/beverages/cappuccino.png"
+                                                        class="w-[120px] h-auto object-contain rotate-[-15deg] drop-shadow-2xl"
+                                                        alt="Latte">
+                                                </div>
+                                                <h3 class="text-xl font-semibold mb-2">Latte Macchiato</h3>
+                                                <p class="text-gray-400 text-sm mb-6">Our cafe will serve you quickly
+                                                </p>
+                                                <div class="flex items-center justify-between w-full px-2 mb-6">
+                                                    <span class="text-2xl font-bold">8,20$</span>
+                                                    <span class="text-gray-400 text-sm">330 ml</span>
+                                                </div>
+                                                <button
+                                                    class="w-full py-3 bg-[#00A862] hover:bg-[#008f52] text-white rounded-full font-semibold transition shadow-lg shadow-green-900/40">Buy
+                                                    Product
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <div class="swiper-slide flex justify-center shrink-0">
+                                            <div
+                                                class="w-[183px] bg-[#121817] border border-green-500/10 rounded-[30px] p-6 flex flex-col items-center text-center text-white mt-12 relative">
+                                                <div
+                                                    class="flex items-center justify-center w-[140px] h-[140px] bg-[#1E3932] rounded-full mb-6 -mt-16 shadow-lg">
+                                                    <img src="https://www.starbucks.com.cn/assets/images/featured/beverages/cappuccino.png"
+                                                        class="w-[120px] h-auto object-contain rotate-[-15deg] drop-shadow-2xl"
+                                                        alt="Espresso">
+                                                </div>
+                                                <h3 class="text-xl font-semibold mb-2">Espresso</h3>
+                                                <p class="text-gray-400 text-sm mb-6">Our cafe will serve you quickly
+                                                </p>
+                                                <div class="flex items-center justify-between w-full px-2 mb-6">
+                                                    <span class="text-2xl font-bold">5,00$</span>
+                                                    <span class="text-gray-400 text-sm">150 ml</span>
+                                                </div>
+                                                <button
+                                                    class="w-full py-3 bg-[#00A862] hover:bg-[#008f52] text-white rounded-full font-semibold transition shadow-lg shadow-green-900/40">Buy
+                                                    Product</button>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <button
+                                    class="swiper-next-btn flex items-center justify-center shrink-0 w-12 h-14 border border-green-500/40 rounded-[18px] text-[#00A862] hover:bg-green-500/10 transition cursor-pointer z-30">
+                                    <span class="text-xl font-bold">➔</span>
+                                </button>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var swiper = new Swiper(".mySwiper", {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                loop: true,
+                navigation: {
+                    nextEl: ".swiper-next-btn",
+                },
+                breakpoints: {
+                    640: {
+                        slidesPerView: 2,
+                        spaceBetween: 20,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                        spaceBetween: 30,
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
